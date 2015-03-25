@@ -1,4 +1,0 @@
-Welcome to the MPG321-e3c wiki!
-
-This is a the version of MPG321 found on Ubuntu's Jaunty Jackalope, with support for extra information output on remote mode.
-Also, works better with Shoutcast than the original one.
