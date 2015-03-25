@@ -1,9 +1,5 @@
-# Welcome to the mpg321 wiki!
-
-## Welcome to the MPG321-e3c wiki!
-
-This is a the version of MPG321 found on Ubuntu's Jaunty Jackalope, with support for extra information output on remote mode.
-Also, works better with Shoutcast than the original one.
+# Welcome to the vborrego/mpg321 wiki!
+Forked from e3c/mpg321 wiki
 
 ## Build on Slackware 14
  * cd /tmp
@@ -12,3 +8,8 @@ Also, works better with Shoutcast than the original one.
  * ./configure
  * make clean
  * make
+
+## Test built executable
+ * ./mpg321 --repeat ~/mp3/SongsXPTO/*.mp3
+
+Should show the playlist and repeat all the musics in the playlist.
